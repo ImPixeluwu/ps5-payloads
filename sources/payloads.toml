@@ -1,0 +1,32 @@
+# Tus payloads. Este es el archivo que se edita a mano; payloads.json,
+# payloads_v2.json, icons.json y la tabla del README se generan solos.
+#
+# Para añadir uno basta con la URL del repositorio entre corchetes y comillas:
+#
+#   ["https://github.com/autor/repo"]
+#
+# Campos opcionales, debajo de la URL:
+#   id               identificador permanente ([a-z0-9._-]); no cambiarlo una vez publicado
+#   name             nombre visible
+#   description      descripción (por defecto, la del repositorio)
+#   category         "System & Jailbreak", "Loaders", "Games", "Files & Saves",
+#                    "Networking & Servers", "Monitoring & Debugging" o "Utilities & Tools"
+#   icon             URL de imagen, ruta local o "@usuario" (por defecto, el avatar del autor)
+#   asset_pattern    expresión regular para elegir el .elf si el release trae varios
+#   track_prerelease true = aceptar también versiones preliminares
+#   skip             true = no publicarlo aunque aparezca en una lista externa
+
+["https://github.com/ZiZc3/VI-Patch"]
+id = "vi-patch"
+name = "VI-Patch"
+description = "Patches for Grand Theft Auto VI. Load it before you start the game."
+category = "Games"
+icon = "https://raw.githubusercontent.com/ZiZc3/VI-Patch/HEAD/src/icon/custom-icon-flat.png"
+asset_pattern = '^vi-patch\.elf$'
+
+["https://github.com/geodox/ps5-discord-ng"]
+id = "ps5-discord-ng"
+name = "ps5-discord-ng"
+description = "Discord Game Base voice chat without PSN, voice overlay and Go Live streaming (FW 11.00-13.60)"
+category = "Networking & Servers"
+asset_pattern = '^ps5-discord-ng\.elf$'

@@ -9,6 +9,7 @@ from pathlib import Path
 CATALOG = Path('payloads.json')
 CATALOG_V2 = Path('payloads_v2.json')
 ICONS = Path('icons.json')
+CATALOG_NAME = 'ImPixeluwu PS5 Payloads'
 
 def atomic_json(path, value):
     path = Path(path)
@@ -17,6 +18,7 @@ def atomic_json(path, value):
         with os.fdopen(fd, 'w', encoding='utf-8') as stream:
             json.dump(value, stream, indent=2, ensure_ascii=False)
             stream.write('\n')
+        os.chmod(temporary, 0o644)  # mkstemp creates 0600 files; these are published
         os.replace(temporary, path)
     finally:
         if os.path.exists(temporary):
@@ -114,7 +116,7 @@ def save_catalog(payloads):
     ensure_ids(payloads)
     atomic_json(CATALOG, [legacy_entry(p) for p in payloads])
     atomic_json(CATALOG_V2, {
-        'name': 'PS5 Payloads',
+        'name': CATALOG_NAME,
         'icons_url': 'icons.json',
         'payloads': [{'id': p['id'], **{k: v for k, v in p.items() if k != 'id'}} for p in payloads],
     })
@@ -123,6 +125,11 @@ def load_icons():
     if not ICONS.exists():
         return {}
     return json.loads(ICONS.read_text(encoding='utf-8'))['icons']
+
+def prune_icons(payloads):
+    """Drop icons no payload references. Call after save_catalog."""
+    used = {p.get('icon_key') for p in payloads}
+    atomic_json(ICONS, {'icons': {k: v for k, v in load_icons().items() if k in used}})
 
 def payload_icon(payload):
     return load_icons().get(payload.get('icon_key'))

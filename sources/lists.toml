@@ -1,0 +1,13 @@
+# Listas externas: todos los payloads de cada lista activa se añaden a los tuyos.
+# Ahora no hay ninguna activa. Para activar una, quita el "#" de sus dos líneas.
+# Lo que pongas en payloads.toml tiene prioridad; usa "skip = true" allí para
+# descartar un payload concreto de una lista.
+
+# [ps5-payloads-mirror]
+# url = "https://raw.githubusercontent.com/itsPLK/ps5-payloads-mirror/main/payloads_v2.json"
+
+# [ps5upload]
+# url = "https://raw.githubusercontent.com/phantomptr/ps5upload/main/client/src-tauri/src/commands/payloads.rs"
+
+# [pldmgr_json]
+# url = "https://raw.githubusercontent.com/RDX-Sci01/PLDMGR_JSON/main/links.txt"
