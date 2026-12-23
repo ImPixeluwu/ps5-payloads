@@ -27,7 +27,9 @@ class UpdateTests(unittest.TestCase):
         Path('README.md').write_text('top\n<!-- PAYLOADS_START -->\nold\n<!-- PAYLOADS_END -->\nend\n')
         self.releases = {}
         self.fetch = mock.Mock(return_value=ELF)
-        for target in (mock.patch.object(up, 'fetch', self.fetch),
+        # Simulated failures must not show up as real warnings in GitHub Actions.
+        for target in (mock.patch.dict(os.environ, {'GITHUB_ACTIONS': ''}),
+                       mock.patch.object(up, 'fetch', self.fetch),
                        mock.patch.object(up, 'set_icon'),
                        mock.patch.object(up, 'get_description', return_value='from repo'),
                        mock.patch.object(up, 'get_release', self.release)):
