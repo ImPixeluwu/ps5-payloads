@@ -7,7 +7,7 @@
 # url = "https://raw.githubusercontent.com/itsPLK/ps5-payloads-mirror/main/payloads_v2.json"
 
 # [ps5upload]
-# url = "https://raw.githubusercontent.com/phantomptr/ps5upload/main/client/src-tauri/src/commands/payloads.rs"
+# url = "https://raw.githubusercontent.com/phantomptr/ps5upload/main/engine/crates/ps5upload-core/src/payload_library/catalogue.rs"
 
 # [pldmgr_json]
 # url = "https://raw.githubusercontent.com/RDX-Sci01/PLDMGR_JSON/main/links.txt"
