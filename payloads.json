@@ -9,7 +9,8 @@
     "last_update": "2026-12-18",
     "version": "1.0.4",
     "category": "Networking & Servers",
-    "checksum": "b4b6d5862331e8ef89419d35c1b4e651c6d0c20e66040b82a9b892275617047f"
+    "checksum": "b4b6d5862331e8ef89419d35c1b4e651c6d0c20e66040b82a9b892275617047f",
+    "icon_key": "a944ed88a5de52d05cbeb75a7f1f3e2d7f9e05d4b523bef3f98c8a319e8427a2"
   },
   {
     "name": "VI-Patch",
