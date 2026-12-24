@@ -17,7 +17,7 @@ https://impixeluwu.github.io/ps5-payloads/payloads_v2.json
 <!-- PAYLOADS_START -->
 | Payload | Versión | Descripción | Actualizado | Enlaces |
 | --- | --- | --- | --- | --- |
-| **ps5-discord-ng** | `1.0.4` | Discord Game Base voice chat without PSN, voice overlay and Go Live streaming (FW 11.00-13.60) | `2026-12-18` | [Repositorio](https://github.com/geodox/ps5-discord-ng) · [Descargar](https://github.com/geodox/ps5-discord-ng/releases/download/1.0.4/ps5-discord-ng.elf) |
+| **ps5-discord-ng** | `1.0.5` | Discord Game Base voice chat without PSN, voice overlay and Go Live streaming (FW 11.00-13.60) | `2026-12-24` | [Repositorio](https://github.com/geodox/ps5-discord-ng) · [Descargar](https://github.com/geodox/ps5-discord-ng/releases/download/1.0.5/ps5-discord-ng.elf) |
 | **VI-Patch** | `v1.9.5` | Patches for Grand Theft Auto VI. Load it before you start the game. | `2026-12-06` | [Repositorio](https://github.com/ZiZc3/VI-Patch) · [Descargar](https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/vi-patch.elf) |
 <!-- PAYLOADS_END -->
 

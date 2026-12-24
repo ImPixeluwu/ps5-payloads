@@ -1,15 +1,15 @@
 [
   {
     "name": "ps5-discord-ng",
-    "filename": "ps5-discord-ng_1.0.4.elf",
-    "url": "https://github.com/geodox/ps5-discord-ng/releases/download/1.0.4/ps5-discord-ng.elf",
+    "filename": "ps5-discord-ng_1.0.5.elf",
+    "url": "https://github.com/geodox/ps5-discord-ng/releases/download/1.0.5/ps5-discord-ng.elf",
     "source": "https://github.com/geodox/ps5-discord-ng",
     "author": "geodox",
     "description": "Discord Game Base voice chat without PSN, voice overlay and Go Live streaming (FW 11.00-13.60)",
-    "last_update": "2026-12-18",
-    "version": "1.0.4",
+    "last_update": "2026-12-24",
+    "version": "1.0.5",
     "category": "Networking & Servers",
-    "checksum": "b4b6d5862331e8ef89419d35c1b4e651c6d0c20e66040b82a9b892275617047f",
+    "checksum": "6bda4c5567401f5644f7eb4ce1df2571d62f1351d9a512d2dac08434fc463ed3",
     "icon_key": "a944ed88a5de52d05cbeb75a7f1f3e2d7f9e05d4b523bef3f98c8a319e8427a2"
   },
   {
