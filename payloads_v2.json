@@ -3,17 +3,31 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "leonida-enhanced-edition",
+      "name": "Leonida Enhanced Edition",
+      "filename": "leonida-enhanced-edition_v3.0.0.elf",
+      "url": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.0.0/leonida-ee.elf",
+      "source": "https://github.com/lowbit/leonida-enhanced-edition",
+      "author": "lowbit",
+      "description": "For GTA VI 01.003.001 and 01.002.001. Load it before you start the game.",
+      "last_update": "2026-12-25",
+      "version": "v3.0.0",
+      "category": "Games",
+      "checksum": "31c36549c1578416dbfec481b944085ac049370fb45004a238d1c24d35705663",
+      "icon_key": "8522cdaa8cc66b5a1d59c58834fbc18061c7b5174c9a089318940cc93e98da7c"
+    },
+    {
       "id": "ps5-discord-ng",
       "name": "ps5-discord-ng",
-      "filename": "ps5-discord-ng_1.0.5.elf",
-      "url": "https://github.com/geodox/ps5-discord-ng/releases/download/1.0.5/ps5-discord-ng.elf",
+      "filename": "ps5-discord-ng_1.0.7.elf",
+      "url": "https://github.com/geodox/ps5-discord-ng/releases/download/1.0.7/ps5-discord-ng.elf",
       "source": "https://github.com/geodox/ps5-discord-ng",
       "author": "geodox",
       "description": "Discord Game Base voice chat without PSN, voice overlay and Go Live streaming (FW 11.00-13.60)",
-      "last_update": "2026-12-24",
-      "version": "1.0.5",
+      "last_update": "2026-12-25",
+      "version": "1.0.7",
       "category": "Networking & Servers",
-      "checksum": "6bda4c5567401f5644f7eb4ce1df2571d62f1351d9a512d2dac08434fc463ed3",
+      "checksum": "cb0f4397febb8ce62c679edc7ac8b0e7cf46d8fa81f8fe26655101dcc367fa02",
       "icon_key": "a944ed88a5de52d05cbeb75a7f1f3e2d7f9e05d4b523bef3f98c8a319e8427a2"
     },
     {
