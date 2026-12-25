@@ -30,3 +30,11 @@ name = "ps5-discord-ng"
 description = "Discord Game Base voice chat without PSN, voice overlay and Go Live streaming (FW 11.00-13.60)"
 category = "Networking & Servers"
 asset_pattern = '^ps5-discord-ng\.elf$'
+
+["https://github.com/lowbit/leonida-enhanced-edition"]
+id = "leonida-enhanced-edition"
+name = "Leonida Enhanced Edition"
+description = "For GTA VI 01.003.001 and 01.002.001. Load it before you start the game."
+category = "Games"
+icon = "https://raw.githubusercontent.com/lowbit/leonida-enhanced-edition/refs/heads/main/images/icon-pm.png"
+asset_pattern = '^leonida-ee\.elf$'
