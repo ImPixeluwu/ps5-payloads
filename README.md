@@ -1,4 +1,4 @@
-# ImPixeluwu PS5 Payloads
+# Parse1nt PS5 Payloads
 
 Repositorio personal de payloads para [PS5 Payload Manager](https://github.com/itsPLK/ps5-payload-manager).
 Se actualiza solo cada 6 horas con GitHub Actions. Aquí no se aloja ningún binario: cada
@@ -9,7 +9,7 @@ descarga enlaza al release de su autor.
 En **Settings → Manage Sources → Add Source**, pega:
 
 ```text
-https://impixeluwu.github.io/ps5-payloads/payloads_v2.json
+https://parse1nt.github.io/ps5-payloads/payloads_v2.json
 ```
 
 ## Payloads
