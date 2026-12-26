@@ -1,20 +1,28 @@
-# Tus payloads. Este es el archivo que se edita a mano; payloads.json,
-# payloads_v2.json, icons.json y la tabla del README se generan solos.
+# Your payloads. This file must be edited manually.
+# payloads.json, payloads_v2.json, icons.json, and the README
+# payload table are generated automatically.
 #
-# Para añadir uno basta con la URL del repositorio entre corchetes y comillas:
+# To add a payload, simply enter its repository URL
+# between square brackets and quotation marks:
 #
-#   ["https://github.com/autor/repo"]
+#   ["https://github.com/author/repo"]
 #
-# Campos opcionales, debajo de la URL:
-#   id               identificador permanente ([a-z0-9._-]); no cambiarlo una vez publicado
-#   name             nombre visible
-#   description      descripción (por defecto, la del repositorio)
+# Optional fields to specify below the URL:
+#
+#   id               Permanent identifier ([a-z0-9._-]).
+#                    Do not change it once published.
+#   name             Display name.
+#   description      Description (defaults to the repository description).
 #   category         "System & Jailbreak", "Loaders", "Games", "Files & Saves",
-#                    "Networking & Servers", "Monitoring & Debugging" o "Utilities & Tools"
-#   icon             URL de imagen, ruta local o "@usuario" (por defecto, el avatar del autor)
-#   asset_pattern    expresión regular para elegir el .elf si el release trae varios
-#   track_prerelease true = aceptar también versiones preliminares
-#   skip             true = no publicarlo aunque aparezca en una lista externa
+#                    "Networking & Servers", "Monitoring & Debugging"
+#                    or "Utilities & Tools".
+#   icon             Image URL, local path, or "@username"
+#                    (defaults to the author's GitHub avatar).
+#   asset_pattern    Regular expression used to select the .elf file
+#                    when a release contains multiple assets.
+#   track_prerelease true = include pre-release versions as well.
+#   skip             true = exclude the payload from the catalog,
+#                    even if it appears in an external list.
 
 ["https://github.com/drakmor/nanoDNS"]
 id = "nanoDNS"
