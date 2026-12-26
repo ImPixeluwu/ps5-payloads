@@ -303,9 +303,9 @@ def update():
 def update_readme(payloads):
     def cell(text):
         return ' '.join(str(text).split()).replace('|', '\\|')
-    rows = ['| Payload | Versión | Descripción | Actualizado | Enlaces |', '| --- | --- | --- | --- | --- |']
+    rows = ['| Payload | Version | Description | Last updated | Links |', '| --- | --- | --- | --- | --- |']
     rows += [f"| **{cell(p['name'])}** | `{cell(p['version'])}` | {cell(p['description'])} | "
-             f"`{p['last_update']}` | [Repositorio]({p['source']}) · [Descargar]({p['url']}) |"
+             f"`{p['last_update']}` | [Repository]({p['source']}) · [Download]({p['url']}) |"
              for p in payloads]
     start, end = '<!-- PAYLOADS_START -->', '<!-- PAYLOADS_END -->'
     head, rest = README.read_text(encoding='utf-8').split(start, 1)
@@ -315,7 +315,7 @@ def update_readme(payloads):
 
 # Colors come first as plain values: old PS5 WebKit ignores color-scheme.
 PAGE = '''<!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -343,7 +343,7 @@ h3, p {{ margin: 0 0 6px; overflow-wrap: anywhere; }}
 </head>
 <body>
 <h1>{title}</h1>
-<p>En Payload Manager: <strong>Settings → Manage Sources → Add Source</strong>, y pega esta dirección:</p>
+<p>In Payload Manager, go to <strong>Settings → Manage Sources → Add Source</strong> and paste this address:</p>
 <code>{url}</code>
 <h2>Payloads ({count})</h2>
 <ul>
@@ -369,7 +369,7 @@ def build_site(payloads):
         items.append(
             f'<li>{image}<div><h3>{e["name"]}</h3><p>{e["description"]}</p>'
             f'<p class="meta">{e["version"]} · {e["last_update"]} · {e["category"]} · {e["author"]}</p>'
-            f'<p class="links"><a href="{e["url"]}">Descargar</a><a href="{e["source"]}">Repositorio</a></p>'
+            f'<p class="links"><a href="{e["url"]}">Download</a><a href="{e["source"]}">Repository</a></p>'
             '</div></li>')
     shutil.rmtree(SITE, ignore_errors=True)
     SITE.mkdir()

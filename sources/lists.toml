@@ -1,7 +1,7 @@
-# Listas externas: todos los payloads de cada lista activa se añaden a los tuyos.
-# Ahora no hay ninguna activa. Para activar una, quita el "#" de sus dos líneas.
-# Lo que pongas en payloads.toml tiene prioridad; usa "skip = true" allí para
-# descartar un payload concreto de una lista.
+# External lists: all payloads from each enabled list are added to your own.
+# None are currently enabled. To enable one, uncomment its two lines.
+# Entries in payloads.toml take precedence; use "skip = true" there to
+# exclude a specific payload from a list.
 
 # [ps5-payloads-mirror]
 # url = "https://raw.githubusercontent.com/itsPLK/ps5-payloads-mirror/main/payloads_v2.json"
