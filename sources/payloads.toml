@@ -16,25 +16,32 @@
 #   track_prerelease true = aceptar también versiones preliminares
 #   skip             true = no publicarlo aunque aparezca en una lista externa
 
-["https://github.com/ZiZc3/VI-Patch"]
-id = "vi-patch"
-name = "VI-Patch"
-description = "Patches for Grand Theft Auto VI. Load it before you start the game."
-category = "Games"
-icon = "https://raw.githubusercontent.com/ZiZc3/VI-Patch/HEAD/src/icon/custom-icon-flat.png"
-asset_pattern = '^vi-patch\.elf$'
-
-["https://github.com/geodox/ps5-discord-ng"]
-id = "ps5-discord-ng"
-name = "ps5-discord-ng"
-description = "Discord Game Base voice chat without PSN, voice overlay and Go Live streaming (FW 11.00-13.60)"
+["https://github.com/drakmor/nanoDNS"]
+id = "nanoDNS"
+name = "nanoDNS"
+description = "Playstation 5 DNS proxy server"
 category = "Networking & Servers"
-asset_pattern = '^ps5-discord-ng\.elf$'
+asset_pattern = '^nanodns\.elf$'
 
-["https://github.com/lowbit/leonida-enhanced-edition"]
-id = "leonida-enhanced-edition"
-name = "Leonida Enhanced Edition"
-description = "For GTA VI 01.003.001 and 01.002.001. Load it before you start the game."
-category = "Games"
-icon = "https://raw.githubusercontent.com/lowbit/leonida-enhanced-edition/refs/heads/main/images/icon-pm.png"
-asset_pattern = '^leonida-ee\.elf$'
+["https://github.com/Fenix46/kstuff-ng-14.xx/"]
+id = "ElKerninoStuff"
+name = "ElKerninoStuff"
+description = "PS5 14.xx kstuff-ng"
+category = "System & Jailbreak"
+asset_pattern = '^kstuff\.elf$'
+
+["https://github.com/Fenix46/ShadowMountPlus-14.23/"] 
+id = "ShadowMountPlus-14.23"
+name = "ShadowMountPlus-14.23"
+description = "Standalone private ShadowMountPlus 1.7beta11 with PS5 14.23 ShellCore offsets and pmap support"
+category = "Utilities & Tools"
+icon = "https://raw.githubusercontent.com/Fenix46/ShadowMountPlus-14.23/refs/heads/main/smp_icon.png"
+asset_pattern = '^shadowmountplus\.elf$'
+
+["https://github.com/X1NONs/PrefBar"]
+id = "PrefBar"
+name = "PrefBar"
+description = "Standalone PS5 Performance Overlay"
+category = "Utilities & Tools"
+icon = "https://github.com/X1NONs/PrefBar/blob/main/Docs/logo.png"
+asset_pattern = '(?i)^prefbar.*\.elf$'
