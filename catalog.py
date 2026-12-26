@@ -9,7 +9,7 @@ from pathlib import Path
 CATALOG = Path('payloads.json')
 CATALOG_V2 = Path('payloads_v2.json')
 ICONS = Path('icons.json')
-CATALOG_NAME = 'ImPixeluwu PS5 Payloads'
+CATALOG_NAME = 'Parse1nt PS5 Payloads'
 
 def atomic_json(path, value):
     path = Path(path)
