@@ -20,6 +20,7 @@ https://impixeluwu.github.io/ps5-payloads/payloads_v2.json
 | **Leonida Enhanced Edition** | `v3.2.0` | For GTA VI 01.003.001 and 01.002.001. Load it before you start the game. | `2026-12-27` | [Repositorio](https://github.com/lowbit/leonida-enhanced-edition) · [Descargar](https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.2.0/leonida-ee.elf) |
 | **ps5-discord-ng** | `1.0.7` | Discord Game Base voice chat without PSN, voice overlay and Go Live streaming (FW 11.00-13.60) | `2026-12-25` | [Repositorio](https://github.com/geodox/ps5-discord-ng) · [Descargar](https://github.com/geodox/ps5-discord-ng/releases/download/1.0.7/ps5-discord-ng.elf) |
 | **VI-Patch** | `v1.9.5` | Patches for Grand Theft Auto VI. Load it before you start the game. | `2026-12-06` | [Repositorio](https://github.com/ZiZc3/VI-Patch) · [Descargar](https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/vi-patch.elf) |
+| **PBS Payload** | `v0.4.0-beta.9` | Playstation Broadcast Stream payload and browser viewer | `2026-11-29` | [Repositorio](https://github.com/seregonwar/PBS-Payload) · [Descargar](https://github.com/seregonwar/PBS-Payload/releases/download/v0.4.0-beta.9/PBS-Payload-0.4.0-beta.9-ps5.elf) |
 <!-- PAYLOADS_END -->
 
 ## Editar la lista

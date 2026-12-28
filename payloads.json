@@ -37,5 +37,18 @@
     "category": "Games",
     "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
     "icon_key": "ca1f870463281c7152eb87a3e1794c8cc4f9fbcc72e9f7dcbf7f737ca07d73c7"
+  },
+  {
+    "name": "pbs-payload",
+    "filename": "pbs-payload_v0.4.0-beta.9.elf",
+    "url": "https://github.com/seregonwar/PBS-Payload/releases/download/v0.4.0-beta.9/PBS-Payload-0.4.0-beta.9-ps5.elf",
+    "source": "https://github.com/seregonwar/PBS-Payload",
+    "author": "seregonwar",
+    "description": "Playstation Broadcast Stream payload and browser viewer",
+    "last_update": "2026-11-29",
+    "version": "v0.4.0-beta.9",
+    "category": "Networking & Servers",
+    "checksum": "36cbf496a8a21000905a6245629181597d9bcf466601e927c20d3fddb761c649",
+    "icon_key": "c82660e4049bb534ef05c573415ed11417e8e886554be8ab1bfdc9cfa6cfc63d"
   }
 ]
