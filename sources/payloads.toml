@@ -46,3 +46,4 @@ description = "Playstation Broadcast Stream payload and browser viewer"
 category = "Networking & Servers"
 icon = "https://raw.githubusercontent.com/seregonwar/PBS-Payload/refs/heads/master/payload/web/logo.png"
 asset_pattern = '^PBS-Payload-.+-ps5\.elf$'
+track_prerelease = true
