@@ -38,3 +38,11 @@ description = "For GTA VI 01.003.001 and 01.002.001. Load it before you start th
 category = "Games"
 icon = "https://raw.githubusercontent.com/lowbit/leonida-enhanced-edition/refs/heads/main/images/icon-pm.png"
 asset_pattern = '^leonida-ee\.elf$'
+
+["https://github.com/seregonwar/PBS-Payload"]
+id = "pbs-payload"
+name = "PBS Payload"
+description = "Playstation Broadcast Stream payload and browser viewer"
+category = "Networking & Servers"
+icon = "https://raw.githubusercontent.com/seregonwar/PBS-Payload/refs/heads/master/payload/web/logo.png"
+asset_pattern = '^PBS-Payload-.+-ps5\.elf$'
