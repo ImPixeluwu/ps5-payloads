@@ -13,6 +13,7 @@ import tomllib
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime
 from pathlib import Path
 
 from catalog import (CATALOG, CATALOG_NAME, CATALOG_V2, ICONS, assign_icon, atomic_json,
@@ -166,10 +167,13 @@ def get_release(source):
     host, owner, repo = parse_repo(source['url'])
     if not source.get('track_prerelease'):
         return api(host, f'repos/{owner}/{repo}/releases/latest')
-    for release in api(host, f'repos/{owner}/{repo}/releases'):
-        if not release.get('draft'):
-            return release
-    raise SourceError('no releases')
+    releases = [r for r in api(host, f'repos/{owner}/{repo}/releases')
+                if not r.get('draft') and r.get('published_at')]
+    if not releases:
+        raise SourceError('no releases')
+    # The API's own order is unreliable: same-day tags can come back sorted as
+    # text, which puts beta.9 before beta.11.
+    return max(releases, key=lambda r: datetime.fromisoformat(r['published_at']))
 
 
 def get_description(source):

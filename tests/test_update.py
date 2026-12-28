@@ -133,5 +133,19 @@ class UpdateTests(unittest.TestCase):
         self.assertNotIn('<script>', Path('_site/index.html').read_text())
 
 
+class ReleaseTests(unittest.TestCase):
+    def test_prereleases_pick_the_latest_published_not_the_first_listed(self):
+        listed = [{'tag_name': tag, 'draft': draft, 'published_at': at} for tag, draft, at in (
+            ('v1-beta.12', True, None),
+            ('v1-beta.9', False, '2026-11-29T16:30:00Z'),
+            ('v1-beta.8', False, '2026-11-29T12:30:00Z'),
+            ('v1-beta.11', False, '2026-11-29T22:50:00Z'),
+            ('v1-beta.10', False, '2026-11-29T21:00:00Z'))]
+        with mock.patch.object(up, 'api', return_value=listed):
+            self.assertEqual(up.get_release({'url': A, 'track_prerelease': True})['tag_name'], 'v1-beta.11')
+        with mock.patch.object(up, 'api', return_value=[]):
+            self.assertRaises(up.SourceError, up.get_release, {'url': A, 'track_prerelease': True})
+
+
 if __name__ == '__main__':
     unittest.main()
