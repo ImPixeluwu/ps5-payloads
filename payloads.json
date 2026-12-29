@@ -1,15 +1,15 @@
 [
   {
     "name": "leonida-enhanced-edition",
-    "filename": "leonida-enhanced-edition_v3.2.0.elf",
-    "url": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.2.0/leonida-ee.elf",
+    "filename": "leonida-enhanced-edition_v3.3.0.elf",
+    "url": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.3.0/leonida-ee.elf",
     "source": "https://github.com/lowbit/leonida-enhanced-edition",
     "author": "lowbit",
     "description": "For GTA VI 01.003.001 and 01.002.001. Load it before you start the game.",
-    "last_update": "2026-12-27",
-    "version": "v3.2.0",
+    "last_update": "2026-12-29",
+    "version": "v3.3.0",
     "category": "Games",
-    "checksum": "a3afdfca31cf081b0ff9643d6f1944b264168854d8a22241ac92a454c801e14c",
+    "checksum": "2b5f722c35714040c2579df8f7e87d2df67335a590d17cfb5606489c7667d67c",
     "icon_key": "8522cdaa8cc66b5a1d59c58834fbc18061c7b5174c9a089318940cc93e98da7c"
   },
   {
